@@ -24,7 +24,7 @@ I enjoy building hands-on projects that demonstrate practical security concepts,
 
 ## 📂 Featured Projects
 
-**EastSide Technologies – Microsoft Entra ID IAM Lab**
+[EastSide Technologies – Microsoft Entra ID IAM Lab](https://github.com/Naim-kashem/EastSide-Technologies-IAM-Lab)
 
 A simulated enterprise IAM environment featuring:
 - 18 fictional employee identities
